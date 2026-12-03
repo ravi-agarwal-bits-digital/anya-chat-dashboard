@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "dataFile": "data/chat_analytics.xlsx",
   "sheetName": "Chats Export",
-  "lastPublishedAt": "2026-11-19T06:41:26.453Z",
-  "sourceFile": "chat_analytics_2026-11-19.xlsx",
-  "recordCount": 6809,
-  "fileSize": 4935014
+  "lastPublishedAt": "2026-12-03T06:57:37.010Z",
+  "sourceFile": "chat_analytics_2026-12-03.xlsx",
+  "recordCount": 7187,
+  "fileSize": 5112702
 }
